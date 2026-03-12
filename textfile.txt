@@ -1,0 +1,9 @@
+iDevOps is a software development approach that combines Development (Dev) and Operations (Ops) teams.
+
+Its main goal is to build, test, and release software faster and more reliably.
+
+It focuses on automation, collaboration, and continuous improvement.
+
+Developers write code while operations teams manage deployment and servers, and DevOps helps them work together smoothly.
+
+Common practices include Continuous Integration (CI), Continuous Deployment (CD), monitoring, and automation tools.
